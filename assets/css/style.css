@@ -373,6 +373,10 @@ section .container {
   color: #18d26e;
   line-height: 0;
 }
+.about-me .content ul i.colbi {
+  padding-left: 25px;
+  color: #db0fee;
+}
 .about-me .content p:last-child {
   margin-bottom: 0;
 }
