@@ -305,6 +305,9 @@ section.section-show {
   opacity: 1;
   padding-bottom: 45px;
 }
+.contact.section-show {
+  top: 30vh;
+}
 section .container {
   background: rgba(0, 0, 0, 0.9);
   padding: 30px;
