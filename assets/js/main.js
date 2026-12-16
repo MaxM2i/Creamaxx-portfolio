@@ -48,6 +48,19 @@
   })
 
   /**
+   * Open the contact section when a service card is clicked
+   */
+  on('click', '#navServices', function(e) {
+    if (e.target.closest('#navServices > div')) {
+      e.preventDefault()
+      let contactLink = select('#navbar .nav-link[href="#contact"]')
+      if (contactLink) {
+        contactLink.click()
+      }
+    }
+  })
+
+  /**
    * Scrool with ofset on links with a class name .scrollto
    */
   on('click', '#navbar .nav-link', function(e) {
