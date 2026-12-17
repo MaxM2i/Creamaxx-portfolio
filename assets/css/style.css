@@ -1031,6 +1031,17 @@ section .container {
     padding: 10px;
     background: rgba(0, 0, 0, 0.8);
   }
+  .contact.section-show {
+    top: 25vw;
+  }
+}
+@media (max-width: 768px) {
+  
+  .contact.section-show {
+    top: 80px;
+  }
+  
+  
 }
 .credits a {
   color: #18d26e;
